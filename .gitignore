@@ -1,0 +1,42 @@
+# Kaggle credentials
+kaggle.json
+
+# Datasets
+kaggle_fashion_raw/
+fashion_domain_dataset/
+data/
+dataset/
+images/
+
+# Model files
+*.keras
+*.tflite
+*.h5
+*.onnx
+*.pt
+*.pth
+*.pkl
+*.joblib
+
+# Training outputs
+checkpoints/
+logs/
+runs/
+wandb/
+mlruns/
+tensorboard/
+smart_wardrobe_model/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
